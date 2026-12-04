@@ -1,0 +1,934 @@
+/* ==========================================================================
+   Forest Sangha — Hoja de estilos principal
+   Paleta oficial según guía Forest Sangha:
+     - Marrón Claro (títulos y encabezados): #C58E00
+     - Marrón Oscuro Forest Sangha (resaltar y comentarios): #AD7121
+     - Ceniza Forest Sangha (texto principal): #5A5D5A
+     - Marfil Forest Sangha (bloques de citas): #EFEFEF
+     - Color Bibliografía (Typst): #239DAD
+     - Fondo: #FFFFFF
+   Tipografía: Alegreya Sans
+   ========================================================================== */
+
+:root {
+  --fs-gold: #C58E00;
+  --fs-umber: #AD7121;
+  --fs-ash: #5A5D5A;
+  --fs-ash-soft: #737773;
+  --fs-ivory: #EFEFEF;
+  --fs-bib: #239DAD;
+  --fs-white: #FFFFFF;
+
+  --fs-border: rgba(197, 142, 0, 0.28);
+  --fs-border-strong: rgba(173, 113, 33, 0.45);
+  --fs-bib-tint: rgba(35, 157, 173, 0.08);
+  --fs-gold-tint: rgba(197, 142, 0, 0.05);
+
+  --font-sans: 'Alegreya Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --max-width: 1100px;
+  --measure: 64ch;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+  scroll-behavior: smooth;
+  background-color: var(--fs-white);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--fs-ash);
+  background-color: var(--fs-white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--fs-umber);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+}
+
+a:hover {
+  color: var(--fs-gold);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--fs-umber);
+  outline-offset: 3px;
+}
+
+/* Enlace de salto accesible */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--fs-white);
+  color: var(--fs-umber);
+  border: 1px solid var(--fs-gold);
+  padding: 0.5rem 1rem;
+  z-index: 1000;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* Contenedor principal */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ==========================================================================
+   Friso superior Sukhothai (patrón arquitectónico repetido en SVG)
+   ========================================================================== */
+.sukhothai-top-band {
+  width: 100%;
+  height: 14px;
+  background-color: var(--fs-white);
+  border-bottom: 1px solid var(--fs-border);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='14' viewBox='0 0 64 14'%3E%3Cpath d='M0 13 L16 13 L24 5 L32 13 L40 5 L48 13 L64 13' fill='none' stroke='%23C58E00' stroke-width='1.1' stroke-opacity='0.65'/%3E%3Cpath d='M28 13 L32 9 L36 13' fill='none' stroke='%23AD7121' stroke-width='1' stroke-opacity='0.65'/%3E%3Ccircle cx='32' cy='3.2' r='1.3' fill='%23C58E00' fill-opacity='0.7'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center bottom;
+}
+
+/* ==========================================================================
+   Cabecera Forest Sangha
+   ========================================================================== */
+.site-header {
+  background-color: var(--fs-white);
+  border-bottom: 1px solid var(--fs-border);
+  position: relative;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.35rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+/* Requisito Forest Sangha: "Forest Sangha" en color #C58E00 */
+.brand-sangha {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--fs-gold);
+  letter-spacing: 0.015em;
+}
+
+.brand-monk {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--fs-umber);
+  margin-top: 0.15rem;
+}
+
+/* Navegación */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--fs-border-strong);
+  color: var(--fs-umber);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--fs-ash);
+  font-size: 1.05rem;
+  font-weight: 500;
+  padding: 0.45rem 0.1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--fs-gold);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 200ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--fs-umber);
+}
+
+.site-nav a:hover::after,
+.site-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--fs-gold);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Tipografía y elementos editoriales
+   ========================================================================== */
+h1, h2, h3, h4 {
+  color: var(--fs-gold);
+  font-weight: 700;
+  line-height: 1.24;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  margin-bottom: 0.9rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  color: var(--fs-umber);
+  margin-bottom: 0.55rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1.15rem;
+  max-width: var(--measure);
+}
+
+.lead {
+  font-size: 1.16rem;
+  line-height: 1.75;
+  color: var(--fs-ash);
+}
+
+.comment-note {
+  color: var(--fs-umber);
+  font-style: italic;
+  font-size: 0.98rem;
+}
+
+/* ==========================================================================
+   Bloque de citas Forest Sangha (Marfil #EFEFEF)
+   ========================================================================== */
+.fs-quote {
+  margin: 2rem 0;
+  padding: 1.45rem 1.75rem;
+  background-color: var(--fs-ivory);
+  border-left: 3px solid var(--fs-umber);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  max-width: var(--measure);
+  position: relative;
+}
+
+.fs-quote .pali {
+  font-style: italic;
+  color: var(--fs-umber);
+  font-size: 1.08rem;
+  margin-bottom: 0.4rem;
+}
+
+.fs-quote p:last-child {
+  margin-bottom: 0;
+}
+
+.fs-quote cite {
+  display: block;
+  margin-top: 0.6rem;
+  font-style: normal;
+  font-size: 0.9rem;
+  color: var(--fs-ash-soft);
+}
+
+/* ==========================================================================
+   Divisor arquitectónico Sukhothai Naga
+   ========================================================================== */
+.naga-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 3rem 0;
+  gap: 1rem;
+}
+
+.naga-divider::before,
+.naga-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--fs-border-strong) 30%,
+    var(--fs-gold)
+  );
+}
+
+.naga-divider::after {
+  background: linear-gradient(
+    to left,
+    transparent,
+    var(--fs-border-strong) 30%,
+    var(--fs-gold)
+  );
+}
+
+.naga-divider svg {
+  width: 140px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Hero / Presentación principal con Buddha Sukhothai de fondo
+   ========================================================================== */
+.hero-sanctuary {
+  position: relative;
+  overflow: hidden;
+  padding: 3.75rem 0 3.25rem;
+  border-bottom: 1px solid var(--fs-border);
+  background-color: var(--fs-white);
+}
+
+/* Fondo con imagen de Buddha tailandés estilo Sukhothai */
+.hero-buddha-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-buddha-img {
+  position: absolute;
+  right: -2%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(560px, 52vw);
+  max-height: 94%;
+  object-fit: contain;
+  opacity: 0.24;
+  mix-blend-mode: multiply;
+  filter: sepia(0.15) contrast(1.02);
+}
+
+/* Degradado sutil para garantizar contraste perfecto del texto a la izquierda */
+.hero-buddha-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(255, 255, 255, 0.92) 48%,
+    rgba(255, 255, 255, 0.35) 78%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.85fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-subtitle {
+  color: var(--fs-umber);
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 0.65rem;
+}
+
+.hero-frame {
+  position: relative;
+  padding: 1.75rem 1.75rem 1.5rem;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--fs-border);
+  backdrop-filter: blur(2px);
+}
+
+/* Motivos de esquina Sukhothai en el cuadro de linaje */
+.sukhothai-corner {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+}
+
+.sukhothai-corner.tl { top: -1px; left: -1px; }
+.sukhothai-corner.tr { top: -1px; right: -1px; transform: scaleX(-1); }
+.sukhothai-corner.bl { bottom: -1px; left: -1px; transform: scaleY(-1); }
+.sukhothai-corner.br { bottom: -1px; right: -1px; transform: scale(-1); }
+
+.lineage-panel h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--fs-border);
+}
+
+.lineage-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lineage-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed rgba(197, 142, 0, 0.2);
+  font-size: 0.96rem;
+}
+
+.lineage-list li:last-child {
+  border-bottom: none;
+}
+
+.lineage-label {
+  display: block;
+  font-weight: 700;
+  color: var(--fs-umber);
+  font-size: 0.86rem;
+}
+
+/* ==========================================================================
+   Sección de los Tres Apartados (Korwat, Traducciones, Tudong)
+   ========================================================================== */
+.pillars-section {
+  padding: 3.75rem 0 2rem;
+}
+
+.section-header {
+  margin-bottom: 2.5rem;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--fs-border);
+  border-bottom: 1px solid var(--fs-border);
+}
+
+.pillar-bay {
+  padding: 2.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.pillar-bay + .pillar-bay {
+  border-left: 1px solid var(--fs-border);
+}
+
+.pillar-arch-icon {
+  width: 54px;
+  height: 44px;
+  margin-bottom: 1.1rem;
+}
+
+.pillar-bay h3 {
+  font-size: 1.45rem;
+  color: var(--fs-gold);
+  margin-bottom: 0.75rem;
+}
+
+.pillar-bay p {
+  font-size: 0.98rem;
+  margin-bottom: 1.25rem;
+}
+
+.pillar-meta {
+  font-size: 0.88rem;
+  color: var(--fs-umber);
+  margin-bottom: 1rem;
+}
+
+.pillar-link {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--fs-umber);
+  text-decoration: none;
+  border-bottom: 1px solid var(--fs-gold);
+  padding-bottom: 0.18rem;
+  align-self: flex-start;
+}
+
+.pillar-link:hover {
+  color: var(--fs-gold);
+  border-bottom-color: var(--fs-umber);
+}
+
+/* ==========================================================================
+   Cabeceras de Subpáginas (Korwat, Traducciones, Tudong)
+   ========================================================================== */
+.page-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 3rem 0 2.5rem;
+  border-bottom: 1px solid var(--fs-border);
+  background-color: var(--fs-white);
+}
+
+.page-banner .hero-buddha-img {
+  width: min(380px, 38vw);
+  opacity: 0.16;
+  right: 2%;
+}
+
+.page-banner .container {
+  position: relative;
+  z-index: 1;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  color: var(--fs-ash-soft);
+  margin-bottom: 0.75rem;
+}
+
+.breadcrumb a {
+  color: var(--fs-umber);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-content {
+  padding: 3rem 0 2.5rem;
+}
+
+/* Diseño de dos columnas para contenido + barra lateral informativa */
+.editorial-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(250px, 0.8fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.sidebar-box {
+  padding: 1.5rem;
+  border: 1px solid var(--fs-border);
+  background-color: var(--fs-white);
+  position: relative;
+}
+
+.sidebar-box h3 {
+  font-size: 1.15rem;
+  color: var(--fs-gold);
+  border-bottom: 1px solid var(--fs-border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+/* ==========================================================================
+   Tablas y listas de documentos / horario Korwat
+   ========================================================================== */
+.korwat-schedule {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0 2.25rem;
+  font-size: 0.97rem;
+}
+
+.korwat-schedule th,
+.korwat-schedule td {
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid var(--fs-border);
+  vertical-align: top;
+}
+
+.korwat-schedule th {
+  color: var(--fs-gold);
+  font-weight: 700;
+  border-bottom: 2px solid var(--fs-gold);
+}
+
+.korwat-schedule td:first-child {
+  color: var(--fs-umber);
+  font-weight: 500;
+  white-space: nowrap;
+  width: 130px;
+}
+
+/* Lista de documentos preparados para carpetas documentos/ */
+.document-list {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+  border-top: 1px solid var(--fs-border);
+}
+
+.document-item {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--fs-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.document-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--fs-gold);
+  margin: 0;
+}
+
+.document-meta {
+  font-size: 0.9rem;
+  color: var(--fs-umber);
+}
+
+.document-status {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--fs-ash-soft);
+  background: var(--fs-ivory);
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-sm);
+  align-self: flex-start;
+  margin-top: 0.2rem;
+}
+
+/* ==========================================================================
+   Sección de Bibliografía y Typst (Color oficial #239DAD)
+   ========================================================================== */
+.bib-box {
+  margin: 2rem 0;
+  padding: 1.4rem 1.65rem;
+  border-left: 3px solid var(--fs-bib);
+  background-color: var(--fs-bib-tint);
+}
+
+.bib-box h3,
+.bib-heading {
+  color: var(--fs-bib);
+  margin-bottom: 0.75rem;
+}
+
+.bib-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bib-list li {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(35, 157, 173, 0.2);
+  font-size: 0.95rem;
+}
+
+.bib-list li:last-child {
+  border-bottom: none;
+}
+
+.bib-ref {
+  color: var(--fs-bib);
+  font-weight: 700;
+}
+
+.bib-link {
+  color: var(--fs-bib);
+}
+
+.bib-link:hover {
+  color: var(--fs-umber);
+}
+
+/* ==========================================================================
+   Bitácora de Tudong (etapas de peregrinación)
+   ========================================================================== */
+.tudong-log {
+  list-style: none;
+  margin: 1.75rem 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 2px solid var(--fs-border-strong);
+}
+
+.tudong-entry {
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.tudong-entry:last-child {
+  padding-bottom: 0.5rem;
+}
+
+.tudong-entry::before {
+  content: "";
+  position: absolute;
+  left: -1.87rem;
+  top: 0.42rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--fs-white);
+  border: 2px solid var(--fs-gold);
+}
+
+.tudong-date {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--fs-umber);
+  margin-bottom: 0.2rem;
+}
+
+/* ==========================================================================
+   Pie de página: Monasterios Hermanos y Copyright Forest Sangha
+   ========================================================================== */
+.site-footer {
+  margin-top: 3rem;
+  background-color: var(--fs-white);
+  border-top: 1px solid var(--fs-border);
+}
+
+.sukhothai-frieze {
+  width: 100%;
+  height: 28px;
+  background-color: var(--fs-white);
+  border-bottom: 1px solid var(--fs-border);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='28' viewBox='0 0 96 28'%3E%3Cpath d='M0 24 Q24 24 32 14 Q40 4 48 14 Q56 24 80 24 L96 24' fill='none' stroke='%23C58E00' stroke-width='1.1' stroke-opacity='0.55'/%3E%3Cpath d='M40 24 Q48 10 56 24' fill='none' stroke='%23AD7121' stroke-width='1' stroke-opacity='0.55'/%3E%3Ccircle cx='48' cy='7' r='1.5' fill='%23C58E00' fill-opacity='0.65'/%3E%3Ccircle cx='16' cy='19' r='1.1' fill='%23AD7121' fill-opacity='0.45'/%3E%3Ccircle cx='80' cy='19' r='1.1' fill='%23AD7121' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+.footer-inner {
+  padding: 3rem 0 2.5rem;
+}
+
+.monasteries-heading {
+  font-size: 1.25rem;
+  color: var(--fs-gold);
+  margin-bottom: 0.4rem;
+}
+
+.monasteries-intro {
+  font-size: 0.94rem;
+  color: var(--fs-ash-soft);
+  margin-bottom: 1.75rem;
+}
+
+.monasteries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid var(--fs-border);
+}
+
+.monastery-region h4 {
+  font-size: 1rem;
+  color: var(--fs-umber);
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(197, 142, 0, 0.2);
+  padding-bottom: 0.25rem;
+}
+
+.monastery-region h5 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--fs-ash);
+  margin: 0.7rem 0 0.25rem;
+}
+
+.monastery-region ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.monastery-region li {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.monastery-region a {
+  color: var(--fs-ash);
+  text-decoration: none;
+}
+
+.monastery-region a:hover {
+  color: var(--fs-umber);
+  text-decoration: underline;
+}
+
+.footer-copyright {
+  padding-top: 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 2rem;
+  font-size: 0.88rem;
+  color: var(--fs-ash-soft);
+}
+
+.footer-copyright p {
+  margin-bottom: 0.55rem;
+  max-width: none;
+}
+
+.footer-dana {
+  color: var(--fs-umber);
+  font-style: italic;
+}
+
+.footer-typst-note {
+  color: var(--fs-bib);
+}
+
+/* ==========================================================================
+   Adaptación móvil / Tablet
+   ========================================================================== */
+@media (max-width: 920px) {
+  .hero-grid,
+  .editorial-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-buddha-img {
+    width: 340px;
+    opacity: 0.14;
+    right: -10%;
+  }
+
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-bay {
+    padding: 1.85rem 0;
+  }
+
+  .pillar-bay + .pillar-bay {
+    border-left: none;
+    border-top: 1px solid var(--fs-border);
+  }
+
+  .monasteries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-copyright {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 680px) {
+  html {
+    font-size: 16.5px;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .nav-toggle {
+    display: inline-block;
+  }
+
+  .site-nav {
+    width: 100%;
+    display: none;
+    border-top: 1px solid var(--fs-border);
+    padding-top: 0.75rem;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+
+  .monasteries-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  a,
+  .site-nav a::after {
+    transition: none;
+  }
+}
