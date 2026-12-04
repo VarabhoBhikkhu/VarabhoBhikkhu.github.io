@@ -745,6 +745,116 @@ p {
   margin-bottom: 0.2rem;
 }
 
+.tudong-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  margin: 0.45rem 0 0.75rem;
+  font-size: 0.92rem;
+  color: var(--fs-ash);
+}
+
+.tudong-stats span strong {
+  color: var(--fs-umber);
+}
+
+.tudong-lessons {
+  margin: 0.5rem 0 0.85rem 1.15rem;
+  padding: 0;
+  font-size: 0.95rem;
+  max-width: var(--measure);
+}
+
+.tudong-lessons li {
+  margin-bottom: 0.3rem;
+}
+
+.gpx-download {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--fs-bib);
+  border: 1px solid rgba(35, 157, 173, 0.38);
+  background-color: var(--fs-bib-tint);
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  margin-top: 0.25rem;
+}
+
+.gpx-download:hover {
+  color: var(--fs-white);
+  background-color: var(--fs-bib);
+  border-color: var(--fs-bib);
+}
+
+/* Nota al pie con la distancia calculada sobre el GPX */
+.gpx-note {
+  width: 100%;
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--fs-ash-soft);
+}
+
+/* Tablas de datos (etapas del recorrido, listas de equipamiento) */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.92rem;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--fs-border);
+  vertical-align: top;
+}
+
+.data-table th {
+  color: var(--fs-gold);
+  font-weight: 700;
+  border-bottom: 2px solid var(--fs-gold);
+}
+
+.data-table td:last-child,
+.data-table th:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.data-table .total-row td {
+  font-weight: 700;
+  color: var(--fs-umber);
+  border-top: 2px solid var(--fs-gold);
+  border-bottom: none;
+}
+
+/* Texto solo para lectores de pantalla (títulos de tabla) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Lista de buenas prácticas de tudong */
+.practices-list {
+  margin: 1rem 0 1.75rem;
+  padding-left: 1.25rem;
+  max-width: var(--measure);
+}
+
+.practices-list li {
+  margin-bottom: 0.4rem;
+}
+
 /* ==========================================================================
    Pie de página: Monasterios Hermanos y Copyright Forest Sangha
    ========================================================================== */
