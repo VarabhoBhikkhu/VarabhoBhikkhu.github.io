@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Sumedharama - Publicaciones" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Ruta de Xuanzang (629-645)</name>
+    <desc>De Chang'an a Nālandā y regreso, según el «Da Tang Xiyu Ji» y la «Vida» de Huili y Yancong Reconstrucción esquemática. Las coordenadas corresponden a los yacimientos o ciudades actuales y tienen una precisión de kilómetros; el trazo entre puntos no reproduce el camino real, sino la sucesión documentada de etapas.</desc>
+    <author>
+      <name>Publicaciones Sumedharama</name>
+    </author>
+    <time>2026-11-01T00:00:00Z</time>
+    <keywords>Xuanzang, Ruta de la Seda, budismo, India, Tang</keywords>
+    <bounds minlat="12.834200" minlon="66.830000" maxlat="42.900000" maxlon="108.942200" />
+  </metadata>
+  <wpt lat="34.261100" lon="108.942200">
+    <name>Chang'an (629)</name>
+    <desc>Chang'an - Xi'an, Shaanxi, China. Capital de los Tang y punto de partida. Xuanzang sale de ella en secreto, sin autorización imperial, en el otoño de 629.</desc>
+    <cmt>Capital | China</cmt>
+    <type>Capital</type>
+    <sym>City (Large)</sym>
+  </wpt>
+  <wpt lat="34.580900" lon="105.724900">
+    <name>Qinzhou (629)</name>
+    <desc>Qinzhou - Tianshui, Gansu, China. Primera etapa documentada, en el valle del Wei. Aquí se le une un joven novicio que lo acompañará parte del camino.</desc>
+    <cmt>Ciudad | China</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="36.060600" lon="103.826800">
+    <name>Lanzhou (629)</name>
+    <desc>Lanzhou - Lanzhou, Gansu, China. Puerta del corredor de Hexi, sobre el curso superior del río Amarillo.</desc>
+    <cmt>Ciudad | China</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="37.928300" lon="102.641000">
+    <name>Liangzhou (629)</name>
+    <desc>Liangzhou - Wuwei, Gansu, China. Término oriental de las rutas de Asia Central. Xuanzang predica aquí un mes y provoca tal expectación que el gobernador ordena detenerlo.</desc>
+    <cmt>Ciudad | China</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="40.520000" lon="95.780000">
+    <name>Guazhou (629)</name>
+    <desc>Guazhou (Anxi) - Guazhou, Gansu, China. Última población del imperio antes del desierto. Desde aquí cruza el Yumen Guan con la ayuda de un guía y de un caballo que conoce el camino.</desc>
+    <cmt>Ciudad | China</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="40.353900" lon="93.864400">
+    <name>Paso de Yumen (629)</name>
+    <desc>Yumen Guan - Yumenguan, Gansu, China. Salida del territorio Tang. En el desierto pierde su odre de agua y está a punto de morir; solo la inquietud de la cabalgadura lo salva al encontrar un manantial.</desc>
+    <cmt>Paso fronterizo | China</cmt>
+    <type>Paso fronterizo</type>
+    <sym>Summit</sym>
+  </wpt>
+  <wpt lat="42.827200" lon="93.515000">
+    <name>Hami (629-630)</name>
+    <desc>Yiwu / Kumul - Hami, Xinjiang, China. Primer oasis tras el Gobi. Lo acogen tres monjes chinos y el rey de Gaochang le envía una invitación.</desc>
+    <cmt>Oasis | China</cmt>
+    <type>Oasis</type>
+    <sym>City (Small)</sym>
+  </wpt>
+  <wpt lat="42.853100" lon="89.529400">
+    <name>Gaochang (630)</name>
+    <desc>Gaochang (Turfan) - Turpan, Xinjiang, China. El rey Qu Wentai lo retiene para hacerlo abad de su reino. Xuanzang responde con una huelga de hambre de tres días y obtiene la libertad, además de cartas de presentación y provisiones.</desc>
+    <cmt>Reino | China</cmt>
+    <type>Reino</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="42.061700" lon="86.568600">
+    <name>Karasahr (630)</name>
+    <desc>Agni / Yanqi - Yanqi, Xinjiang, China. Reino de lengua indoeuropea, con monasterios hīnayāna y una comunidad monástica numerosa.</desc>
+    <cmt>Oasis | China</cmt>
+    <type>Oasis</type>
+    <sym>City (Small)</sym>
+  </wpt>
+  <wpt lat="41.717800" lon="82.962200">
+    <name>Kucha (630)</name>
+    <desc>Kuci - Kuqa, Xinjiang, China. Centro del buddhismo del Tarim y de la música de la Ruta de la Seda. Xuanzang asiste a una asamblea religiosa y describe los monasterios y las grutas de Kizil.</desc>
+    <cmt>Reino | China</cmt>
+    <type>Reino</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="41.168800" lon="80.260000">
+    <name>Aksu (630)</name>
+    <desc>Baluka - Aksu, Xinjiang, China. Última etapa antes de la gran travesía de la Tian Shan.</desc>
+    <cmt>Oasis | China</cmt>
+    <type>Oasis</type>
+    <sym>City (Small)</sym>
+  </wpt>
+  <wpt lat="41.970000" lon="78.320000">
+    <name>Paso de Bedel (630)</name>
+    <desc>Ling Shan (Montaña de Hielo) - Frontera China-Kirguistán. Paso glaciar de más de 4000 m. El relato describe ventiscas, nieve perpetua y la pérdida de buena parte de la caravana.</desc>
+    <cmt>Paso de montaña | China / Kirguistán</cmt>
+    <type>Paso de montaña</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="42.416700" lon="77.250000">
+    <name>Lago Issyk-Kul (630)</name>
+    <desc>Qingchi (Lago Claro) - Issyk-Kul, Kirguistán. Lago salado que no se hiela, llamado «lago caliente» por los viajeros. Xuanzang lo bordea por la orilla meridional.</desc>
+    <cmt>Lago | Kirguistán</cmt>
+    <type>Lago</type>
+    <sym>Water, Blue</sym>
+  </wpt>
+  <wpt lat="42.805200" lon="75.199900">
+    <name>Suyab (630)</name>
+    <desc>Suye / Suyab - Yacimiento de Ak-Beshim, Tokmok, Kirguistán. Capital de los turcos occidentales. El kagan Tong Yabghu lo recibe en su campamento, le ofrece jugo de uva en lugar de vino y le asigna un intérprete para el resto del viaje.</desc>
+    <cmt>Ciudad | Kirguistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="42.900000" lon="71.366700">
+    <name>Talas (630)</name>
+    <desc>Talas - Taraz, Kazajistán. Etapa en la estepa occidental de los turcos, camino de la Sogdiana.</desc>
+    <cmt>Ciudad | Kazajistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="41.311100" lon="69.279700">
+    <name>Chach (630)</name>
+    <desc>Chach - Taskent, Uzbekistán. Ciudad comercial sogdiana, descrita por su riqueza y por la tolerancia religiosa de sus habitantes.</desc>
+    <cmt>Ciudad | Uzbekistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="39.654700" lon="66.975800">
+    <name>Samarcanda (630)</name>
+    <desc>Samarkand - Samarcanda, Uzbekistán. Capital de Sogdiana. Xuanzang encuentra los monasterios buddhistas abandonados, predica ante el rey y obtiene permiso para ordenar monjes.</desc>
+    <cmt>Ciudad | Uzbekistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="39.057800" lon="66.830000">
+    <name>Kesh (630)</name>
+    <desc>Kesh - Shahrisabz, Uzbekistán. Etapa al sur de Samarcanda, en el camino hacia el Oxus.</desc>
+    <cmt>Ciudad | Uzbekistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="38.220000" lon="66.850000">
+    <name>Puerta de Hierro (630)</name>
+    <desc>Puerta de Hierro - Desfiladero de Derbent, Uzbekistán. Estrechamiento fortificado que cerraba el paso entre Sogdiana y Bactriana. La localización exacta sigue discutiéndose.</desc>
+    <cmt>Paso | Uzbekistán</cmt>
+    <type>Paso</type>
+    <sym>Summit</sym>
+  </wpt>
+  <wpt lat="37.224200" lon="67.278300">
+    <name>Termez (630-631)</name>
+    <desc>Tarmita - Termez, Uzbekistán. A orillas del Oxus. Xuanzang cuenta más de mil monjes y numerosos monasterios activos.</desc>
+    <cmt>Ciudad | Uzbekistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="36.758100" lon="66.898100">
+    <name>Balkh (631)</name>
+    <desc>Bactra - Balkh, Afganistán. Gran centro buddhista de Bactriana, con decenas de monasterios. Aquí pasa el verano y estudia con el maestro Prajñāgupta.</desc>
+    <cmt>Ciudad | Afganistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="36.728600" lon="68.868100">
+    <name>Kunduz (631)</name>
+    <desc>Kunduz / Drapsak - Kunduz, Afganistán. Etapa hacia el Hindu Kush, en la ruta que sube al valle superior del Oxus.</desc>
+    <cmt>Ciudad | Afganistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="34.825000" lon="67.833300">
+    <name>Bāmiyān (632)</name>
+    <desc>Bāmīyān - Bamyan, Afganistán. Los dos grandes Buddhas tallados en la roca, de 35 y 53 m, y una comunidad monástica de miles de monjes. Las estatuas fueron destruidas en 2001.</desc>
+    <cmt>Monasterio | Afganistán</cmt>
+    <type>Monasterio</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="35.013900" lon="69.171400">
+    <name>Kapiśa (632)</name>
+    <desc>Kapiśī - Charikar, Afganistán. Reino buddhista de la cuenca del Kabul, con reliquias y monasterios; su rey controlaba Gandhāra y Lampāka.</desc>
+    <cmt>Reino | Afganistán</cmt>
+    <type>Reino</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="34.434200" lon="70.447800">
+    <name>Adināpura (632)</name>
+    <desc>Nagarahāra - Jalalabad, Afganistán. Aquí considera Xuanzang que ha entrado en la India. Visita la gruta donde la tradición sitúa la sombra proyectada del Buddha.</desc>
+    <cmt>Ciudad | Afganistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="34.075000" lon="71.140000">
+    <name>Paso de Khyber (632 / 644)</name>
+    <desc>Khyber - Frontera Afganistán-Pakistán. Corredor histórico entre Kabul y Peshawar. Xuanzang lo cruza a la ida y lo vuelve a cruzar en el regreso.</desc>
+    <cmt>Paso | Afganistán / Pakistán</cmt>
+    <type>Paso</type>
+    <sym>Summit</sym>
+  </wpt>
+  <wpt lat="34.014400" lon="71.567500">
+    <name>Puruṣapura (632)</name>
+    <desc>Puruṣapura - Peshawar, Pakistán. Antigua capital de Gandhāra. El buddhismo declinaba, pero Xuanzang describe la gran estupa de Kaniṣka y el monasterio que la rodeaba.</desc>
+    <cmt>Ciudad | Pakistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="33.745800" lon="72.787500">
+    <name>Tākṣaśilā (632-633)</name>
+    <desc>Tākṣaśilā - Taxila, Punyab, Pakistán. Ciudad universitaria del Gandhāra antiguo, ya en ruinas en el siglo VII. Visita la estupa de Dharmarājika y los monasterios del valle.</desc>
+    <cmt>Ciudad | Pakistán</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="34.090000" lon="74.790000">
+    <name>Cachemira (633-634)</name>
+    <desc>Kāśmīra - Srinagar, Jammu y Cachemira, India. Pasa aquí cerca de dos años estudiando con el maestro Vinayaprabha y copiando textos, entre ellos el «Yogācārabhūmi».</desc>
+    <cmt>Reino | India</cmt>
+    <type>Reino</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="31.326000" lon="75.576200">
+    <name>Jālandhara (634)</name>
+    <desc>Jālandhara - Jalandhar, Punyab, India. Entrada en la llanura indogangética y punto de partida del recorrido por los lugares santos.</desc>
+    <cmt>Ciudad | India</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="27.492500" lon="77.673600">
+    <name>Mathurā (634)</name>
+    <desc>Mathurā - Mathura, Uttar Pradesh, India. Centro del buddhismo y del brahmanismo; Xuanzang describe veinte monasterios y la escuela de los sautrāntika.</desc>
+    <cmt>Ciudad | India</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="27.051000" lon="79.914000">
+    <name>Kanyākubja (643)</name>
+    <desc>Kanyākubja - Kannauj, Uttar Pradesh, India. Capital de Harṣavardhana. Aquí se celebra en 643 una gran asamblea buddhista y el rey despide a Xuanzang con una escolta para el regreso.</desc>
+    <cmt>Capital | India</cmt>
+    <type>Capital</type>
+    <sym>City (Large)</sym>
+  </wpt>
+  <wpt lat="25.435800" lon="81.846300">
+    <name>Prayāga (643)</name>
+    <desc>Prayāga - Prayagraj, Uttar Pradesh, India. Confluencia del Ganges y el Yamuna. Xuanzang presencia la distribución de limosnas de Harṣa, que dura setenta y cinco días.</desc>
+    <cmt>Ciudad | India</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="27.510000" lon="82.045000">
+    <name>Śrāvastī (637)</name>
+    <desc>Sāvatthī - Saheth-Maheth, Uttar Pradesh, India. Capital de Kosala y lugar del monasterio de Jetavana. Xuanzang encuentra la ciudad desierta y solo algunos monjes entre las ruinas.</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="27.573600" lon="83.053100">
+    <name>Kapilavastu (637)</name>
+    <desc>Kapilavatthu - Piprahwa, Uttar Pradesh, India. Ciudad natal del Buddha. La identificación del yacimiento es objeto de debate entre Piprahwa y Tilaurakot (Nepal).</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="27.483300" lon="83.276100">
+    <name>Lumbinī (637)</name>
+    <desc>Lumbinī - Lumbini, Nepal. Lugar del nacimiento del Buddha. Xuanzang ve el pilar de Aśoka, el estanque y el árbol sagrado, y confirma la tradición del jardín de Lumbinī.</desc>
+    <cmt>Yacimiento | Nepal</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="26.740000" lon="83.889000">
+    <name>Kuśinagara (637)</name>
+    <desc>Kusinārā - Kushinagar, Uttar Pradesh, India. Lugar del parinibbāna. Describe la estupa, el bosque de sālas y el río donde el Buddha se bañó por última vez.</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.990000" lon="85.130000">
+    <name>Vaiśālī (637)</name>
+    <desc>Vesālī - Vaishali, Bihar, India. Sede del segundo concilio. Xuanzang ve el pilar de Aśoka con el león y la estupa donde se anunció el parinibbāna.</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.378000" lon="83.025100">
+    <name>Sārnāth (637)</name>
+    <desc>Isipatana / Mṛgadāva - Sarnath, Uttar Pradesh, India. Parque de las Gacelas, donde el Buddha pronunció el primer sermón. Xuanzang describe la gran estupa Dhamek y un monasterio de mil quinientos monjes.</desc>
+    <cmt>Monasterio | India</cmt>
+    <type>Monasterio</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.318900" lon="83.012800">
+    <name>Vārāṇasī (637)</name>
+    <desc>Bārāṇasī - Varanasi, Uttar Pradesh, India. Ciudad santa a orillas del Ganges, con decenas de monasterios y una intensa vida religiosa que Xuanzang describe con detalle.</desc>
+    <cmt>Ciudad | India</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="24.695000" lon="84.992500">
+    <name>Bodh Gayā (637)</name>
+    <desc>Buddhagayā - Bodh Gaya, Bihar, India. Lugar de la iluminación, bajo el árbol de la Bodhi. Xuanzang describe el templo, la valla de piedra y las estupas levantadas por Aśoka.</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.030000" lon="85.420000">
+    <name>Rājagṛha (637)</name>
+    <desc>Rājagaha - Rajgir, Bihar, India. Capital de Magadha y sede del primer concilio. Visita el monte Vulture, la gruta de la primera enseñanza y los muros de la ciudad antigua.</desc>
+    <cmt>Yacimiento | India</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.136700" lon="85.443900">
+    <name>Nālandā (637-643)</name>
+    <desc>Nālandā - Nalanda, Bihar, India. El gran monasterio-universidad, con miles de monjes y estudiantes. Xuanzang estudia con Śīlabhadra, enseña y compone obras durante casi seis años.</desc>
+    <cmt>Monasterio | India</cmt>
+    <type>Monasterio</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="25.250000" lon="86.980000">
+    <name>Champā (638-640)</name>
+    <desc>Champā - Bhagalpur, Bihar, India. Etapa del recorrido por el este de la India, en la orilla del Ganges.</desc>
+    <cmt>Excursión | India</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="26.144500" lon="91.736200">
+    <name>Kāmarūpa (638-640)</name>
+    <desc>Kāmarūpa - Guwahati, Assam, India. Reino del valle del Brahmaputra. El rey Bhāskaravarman lo invita y luego lo escolta de vuelta a Kanyākubja.</desc>
+    <cmt>Excursión | India</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="23.460700" lon="91.180900">
+    <name>Samataṭa (638-640)</name>
+    <desc>Samataṭa - Comilla, Bangladés. Delta del Ganges. Xuanzang describe una región con monasterios activos y comercio marítimo.</desc>
+    <cmt>Excursión | Bangladés</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="16.573000" lon="80.358000">
+    <name>Amarāvatī (640)</name>
+    <desc>Dhānyakaṭaka - Amaravati, Andhra Pradesh, India. Gran estupa del sur, en el delta del Krishna. Xuanzang estudia aquí el Abhidharma y describe numerosos monasterios.</desc>
+    <cmt>Excursión | India</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="12.834200" lon="79.703600">
+    <name>Kāñcīpuram (640)</name>
+    <desc>Kāñcīpura - Kanchipuram, Tamil Nadu, India. Capital de los Pallava. Pretendía embarcar hacia Sri Lanka, pero la hambruna y los disturbios del reino se lo impidieron.</desc>
+    <cmt>Excursión | India</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="20.553300" lon="75.700300">
+    <name>Ajantā (641)</name>
+    <desc>Monasterios de Maharashtra - Grutas de Ajanta, Maharashtra, India. Xuanzang describe un monasterio excavado en la roca que los especialistas identifican con Ajantā, aunque no consta que lo visitara personalmente.</desc>
+    <cmt>Excursión | India</cmt>
+    <type>Excursión</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="37.050000" lon="73.400000">
+    <name>Corredor de Wakhan (644)</name>
+    <desc>Valle superior del Oxus - Wakhan, Afganistán. Ruta de los Pamires hacia el Tarim, entre cumbres de más de 7000 m.</desc>
+    <cmt>Paso de montaña | Afganistán</cmt>
+    <type>Paso de montaña</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="37.772900" lon="75.228000">
+    <name>Tashkurgan (644)</name>
+    <desc>Kabhanda / Sarikol - Tashkurgan, Xinjiang, China. Salida de los Pamires. Aquí muere el elefante que transportaba parte de los manuscritos, que se pierden en el barranco.</desc>
+    <cmt>Paso de montaña | China</cmt>
+    <type>Paso de montaña</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="39.468100" lon="75.993800">
+    <name>Kashgar (644)</name>
+    <desc>Shule / Kashgar - Kashgar, Xinjiang, China. Encrucijada de las rutas norte y sur del Tarim. Desde aquí pide a los monasterios de Kucha y Kashgar copias de los textos perdidos.</desc>
+    <cmt>Oasis | China</cmt>
+    <type>Oasis</type>
+    <sym>City (Small)</sym>
+  </wpt>
+  <wpt lat="38.416700" lon="77.240000">
+    <name>Yarkand (644)</name>
+    <desc>Cokkuka - Yarkant, Xinjiang, China. Etapa en la ruta meridional del Tarim, camino de Khotan.</desc>
+    <cmt>Oasis | China</cmt>
+    <type>Oasis</type>
+    <sym>City (Small)</sym>
+  </wpt>
+  <wpt lat="37.116700" lon="79.916700">
+    <name>Khotan (644)</name>
+    <desc>Kustana / Hotan - Hotan, Xinjiang, China. Reino buddhista de la ruta meridional. Xuanzang permanece aquí siete meses, traduciendo y esperando la respuesta del emperador a su solicitud de regreso.</desc>
+    <cmt>Reino | China</cmt>
+    <type>Reino</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <wpt lat="37.050000" lon="82.700000">
+    <name>Niya (645)</name>
+    <desc>Niya - Ruinas de Niya, Xinjiang, China. Etapa en el borde meridional del Taklamakán, entre dunas y ríos secos.</desc>
+    <cmt>Yacimiento | China</cmt>
+    <type>Yacimiento</type>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="40.141100" lon="94.663900">
+    <name>Dunhuang (645)</name>
+    <desc>Dunhuang / Shazhou - Dunhuang, Gansu, China. Puerta de entrada al imperio. El emperador Taizong le ordena venir a la capital y envía funcionarios a recibirlo.</desc>
+    <cmt>Ciudad | China</cmt>
+    <type>Ciudad</type>
+    <sym>City (Medium)</sym>
+  </wpt>
+  <trk>
+    <name>Ida (629-637)</name>
+    <desc>Chang'an - Nālandā: corredor de Hexi, cuenca del Tarim, Semirechie, Sogdiana, Bactriana, Gandhāra, Cachemira y llanura del Ganges.</desc>
+    <src>Reconstruccion esquemática</src>
+    <trkseg>
+      <trkpt lat="34.261100" lon="108.942200">
+        <name>Chang'an</name>
+      </trkpt>
+      <trkpt lat="34.580900" lon="105.724900">
+        <name>Qinzhou</name>
+      </trkpt>
+      <trkpt lat="36.060600" lon="103.826800">
+        <name>Lanzhou</name>
+      </trkpt>
+      <trkpt lat="37.928300" lon="102.641000">
+        <name>Liangzhou</name>
+      </trkpt>
+      <trkpt lat="40.520000" lon="95.780000">
+        <name>Guazhou</name>
+      </trkpt>
+      <trkpt lat="40.353900" lon="93.864400">
+        <name>Paso de Yumen</name>
+      </trkpt>
+      <trkpt lat="42.827200" lon="93.515000">
+        <name>Hami</name>
+      </trkpt>
+      <trkpt lat="42.853100" lon="89.529400">
+        <name>Gaochang</name>
+      </trkpt>
+      <trkpt lat="42.061700" lon="86.568600">
+        <name>Karasahr</name>
+      </trkpt>
+      <trkpt lat="41.717800" lon="82.962200">
+        <name>Kucha</name>
+      </trkpt>
+      <trkpt lat="41.168800" lon="80.260000">
+        <name>Aksu</name>
+      </trkpt>
+      <trkpt lat="41.970000" lon="78.320000">
+        <name>Paso de Bedel</name>
+      </trkpt>
+      <trkpt lat="42.416700" lon="77.250000">
+        <name>Lago Issyk-Kul</name>
+      </trkpt>
+      <trkpt lat="42.805200" lon="75.199900">
+        <name>Suyab</name>
+      </trkpt>
+      <trkpt lat="42.900000" lon="71.366700">
+        <name>Talas</name>
+      </trkpt>
+      <trkpt lat="41.311100" lon="69.279700">
+        <name>Chach</name>
+      </trkpt>
+      <trkpt lat="39.654700" lon="66.975800">
+        <name>Samarcanda</name>
+      </trkpt>
+      <trkpt lat="39.057800" lon="66.830000">
+        <name>Kesh</name>
+      </trkpt>
+      <trkpt lat="38.220000" lon="66.850000">
+        <name>Puerta de Hierro</name>
+      </trkpt>
+      <trkpt lat="37.224200" lon="67.278300">
+        <name>Termez</name>
+      </trkpt>
+      <trkpt lat="36.758100" lon="66.898100">
+        <name>Balkh</name>
+      </trkpt>
+      <trkpt lat="36.728600" lon="68.868100">
+        <name>Kunduz</name>
+      </trkpt>
+      <trkpt lat="34.825000" lon="67.833300">
+        <name>Bāmiyān</name>
+      </trkpt>
+      <trkpt lat="35.013900" lon="69.171400">
+        <name>Kapiśa</name>
+      </trkpt>
+      <trkpt lat="34.434200" lon="70.447800">
+        <name>Adināpura</name>
+      </trkpt>
+      <trkpt lat="34.075000" lon="71.140000">
+        <name>Paso de Khyber</name>
+      </trkpt>
+      <trkpt lat="34.014400" lon="71.567500">
+        <name>Puruṣapura</name>
+      </trkpt>
+      <trkpt lat="33.745800" lon="72.787500">
+        <name>Tākṣaśilā</name>
+      </trkpt>
+      <trkpt lat="34.090000" lon="74.790000">
+        <name>Cachemira</name>
+      </trkpt>
+      <trkpt lat="31.326000" lon="75.576200">
+        <name>Jālandhara</name>
+      </trkpt>
+      <trkpt lat="27.492500" lon="77.673600">
+        <name>Mathurā</name>
+      </trkpt>
+      <trkpt lat="27.051000" lon="79.914000">
+        <name>Kanyākubja</name>
+      </trkpt>
+      <trkpt lat="27.510000" lon="82.045000">
+        <name>Śrāvastī</name>
+      </trkpt>
+      <trkpt lat="27.573600" lon="83.053100">
+        <name>Kapilavastu</name>
+      </trkpt>
+      <trkpt lat="27.483300" lon="83.276100">
+        <name>Lumbinī</name>
+      </trkpt>
+      <trkpt lat="26.740000" lon="83.889000">
+        <name>Kuśinagara</name>
+      </trkpt>
+      <trkpt lat="25.990000" lon="85.130000">
+        <name>Vaiśālī</name>
+      </trkpt>
+      <trkpt lat="25.378000" lon="83.025100">
+        <name>Sārnāth</name>
+      </trkpt>
+      <trkpt lat="25.318900" lon="83.012800">
+        <name>Vārāṇasī</name>
+      </trkpt>
+      <trkpt lat="24.695000" lon="84.992500">
+        <name>Bodh Gayā</name>
+      </trkpt>
+      <trkpt lat="25.030000" lon="85.420000">
+        <name>Rājagṛha</name>
+      </trkpt>
+      <trkpt lat="25.136700" lon="85.443900">
+        <name>Nālandā</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Regreso (643-645)</name>
+    <desc>Nālandā - Kanyākubja - Prayāga - Khyber - Pamires - Khotan - Dunhuang - Chang'an.</desc>
+    <src>Reconstruccion esquemática</src>
+    <trkseg>
+      <trkpt lat="25.136700" lon="85.443900">
+        <name>Nālandā</name>
+      </trkpt>
+      <trkpt lat="27.051000" lon="79.914000">
+        <name>Kanyākubja</name>
+      </trkpt>
+      <trkpt lat="25.435800" lon="81.846300">
+        <name>Prayāga</name>
+      </trkpt>
+      <trkpt lat="27.051000" lon="79.914000">
+        <name>Kanyākubja</name>
+      </trkpt>
+      <trkpt lat="31.326000" lon="75.576200">
+        <name>Jālandhara</name>
+      </trkpt>
+      <trkpt lat="33.745800" lon="72.787500">
+        <name>Tākṣaśilā</name>
+      </trkpt>
+      <trkpt lat="34.014400" lon="71.567500">
+        <name>Puruṣapura</name>
+      </trkpt>
+      <trkpt lat="34.075000" lon="71.140000">
+        <name>Paso de Khyber</name>
+      </trkpt>
+      <trkpt lat="34.434200" lon="70.447800">
+        <name>Adināpura</name>
+      </trkpt>
+      <trkpt lat="35.013900" lon="69.171400">
+        <name>Kapiśa</name>
+      </trkpt>
+      <trkpt lat="34.825000" lon="67.833300">
+        <name>Bāmiyān</name>
+      </trkpt>
+      <trkpt lat="36.758100" lon="66.898100">
+        <name>Balkh</name>
+      </trkpt>
+      <trkpt lat="36.728600" lon="68.868100">
+        <name>Kunduz</name>
+      </trkpt>
+      <trkpt lat="37.050000" lon="73.400000">
+        <name>Corredor de Wakhan</name>
+      </trkpt>
+      <trkpt lat="37.772900" lon="75.228000">
+        <name>Tashkurgan</name>
+      </trkpt>
+      <trkpt lat="39.468100" lon="75.993800">
+        <name>Kashgar</name>
+      </trkpt>
+      <trkpt lat="38.416700" lon="77.240000">
+        <name>Yarkand</name>
+      </trkpt>
+      <trkpt lat="37.116700" lon="79.916700">
+        <name>Khotan</name>
+      </trkpt>
+      <trkpt lat="37.050000" lon="82.700000">
+        <name>Niya</name>
+      </trkpt>
+      <trkpt lat="40.141100" lon="94.663900">
+        <name>Dunhuang</name>
+      </trkpt>
+      <trkpt lat="40.520000" lon="95.780000">
+        <name>Guazhou</name>
+      </trkpt>
+      <trkpt lat="34.261100" lon="108.942200">
+        <name>Chang'an</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

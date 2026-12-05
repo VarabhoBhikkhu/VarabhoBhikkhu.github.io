@@ -662,6 +662,54 @@ p {
   margin-top: 0.2rem;
 }
 
+/* Descripción breve del documento */
+.document-desc {
+  margin: 0.15rem 0 0.1rem;
+  font-size: 0.97rem;
+  color: var(--fs-ash);
+  max-width: var(--measure);
+}
+
+/* Enlaces de descarga (PDF, EPUB, GPX…) */
+.document-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.7rem;
+  margin-top: 0.45rem;
+}
+
+.document-download {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--fs-white);
+  background-color: var(--fs-gold);
+  border: 1px solid var(--fs-gold);
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.document-download:hover {
+  color: var(--fs-white);
+  background-color: var(--fs-umber);
+  border-color: var(--fs-umber);
+}
+
+/* Formato secundario (EPUB, Markdown, GPX, fuente Typst) */
+.document-download--alt {
+  color: var(--fs-bib);
+  background-color: var(--fs-bib-tint);
+  border-color: rgba(35, 157, 173, 0.38);
+}
+
+.document-download--alt:hover {
+  color: var(--fs-white);
+  background-color: var(--fs-bib);
+  border-color: var(--fs-bib);
+}
+
 /* ==========================================================================
    Sección de Bibliografía y Typst (Color oficial #239DAD)
    ========================================================================== */
