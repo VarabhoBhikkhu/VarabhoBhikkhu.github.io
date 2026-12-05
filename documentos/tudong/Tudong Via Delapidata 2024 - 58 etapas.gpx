@@ -5,8 +5,350 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd http://www.topografix.com/GPX/gpx_style/0/2 https://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 https://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd">
 <metadata>
-  <name>Tudong Via Delapidata 2024</name>
+  <name>Tudong Via Delapidata 2024 - 58 etapas</name>
 </metadata>
+<wpt lat="37.532166" lon="-6.050865">
+  <ele>20</ele>
+  <name>Etapa 01</name>
+  <desc>Frontera etapa 1|2 - km 21.1 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="37.688006" lon="-5.987967">
+  <ele>321</ele>
+  <name>Etapa 02</name>
+  <desc>Frontera etapa 2|3 - km 42.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="37.830578" lon="-6.073980">
+  <ele>386</ele>
+  <name>Etapa 03</name>
+  <desc>Frontera etapa 3|4 - km 63.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="37.961576" lon="-6.162293">
+  <ele>462</ele>
+  <name>Etapa 04</name>
+  <desc>Frontera etapa 4|5 - km 84.5 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.104990" lon="-6.292008">
+  <ele>691</ele>
+  <name>Etapa 05</name>
+  <desc>Frontera etapa 5|6 - km 105.7 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.276384" lon="-6.315847">
+  <ele>570</ele>
+  <name>Etapa 06</name>
+  <desc>Frontera etapa 6|7 - km 126.8 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.426276" lon="-6.418370">
+  <ele>512</ele>
+  <name>Etapa 07</name>
+  <desc>Frontera etapa 7|8 - km 147.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.573135" lon="-6.340845">
+  <ele>407</ele>
+  <name>Etapa 08</name>
+  <desc>Frontera etapa 8|9 - km 169.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.755767" lon="-6.365974">
+  <ele>320</ele>
+  <name>Etapa 09</name>
+  <desc>Frontera etapa 9|10 - km 190.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="38.929883" lon="-6.350237">
+  <ele>223</ele>
+  <name>Etapa 10</name>
+  <desc>Frontera etapa 10|11 - km 211.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.077211" lon="-6.282074">
+  <ele>319</ele>
+  <name>Etapa 11</name>
+  <desc>Frontera etapa 11|12 - km 232.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.234325" lon="-6.294533">
+  <ele>388</ele>
+  <name>Etapa 12</name>
+  <desc>Frontera etapa 12|13 - km 253.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.408218" lon="-6.354580">
+  <ele>440</ele>
+  <name>Etapa 13</name>
+  <desc>Frontera etapa 13|14 - km 274.7 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.568004" lon="-6.419904">
+  <ele>353</ele>
+  <name>Etapa 14</name>
+  <desc>Frontera etapa 14|15 - km 295.8 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.721888" lon="-6.448414">
+  <ele>249</ele>
+  <name>Etapa 15</name>
+  <desc>Frontera etapa 15|16 - km 317.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="39.854435" lon="-6.332546">
+  <ele>452</ele>
+  <name>Etapa 16</name>
+  <desc>Frontera etapa 16|17 - km 338.1 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.002232" lon="-6.254330">
+  <ele>260</ele>
+  <name>Etapa 17</name>
+  <desc>Frontera etapa 17|18 - km 359.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.140597" lon="-6.142291">
+  <ele>410</ele>
+  <name>Etapa 18</name>
+  <desc>Frontera etapa 18|19 - km 380.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.234731" lon="-5.960730">
+  <ele>478</ele>
+  <name>Etapa 19</name>
+  <desc>Frontera etapa 19|20 - km 401.5 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.373808" lon="-5.846486">
+  <ele>675</ele>
+  <name>Etapa 20</name>
+  <desc>Frontera etapa 20|21 - km 422.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.535573" lon="-5.760110">
+  <ele>988</ele>
+  <name>Etapa 21</name>
+  <desc>Frontera etapa 21|22 - km 443.7 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.699844" lon="-5.765474">
+  <ele>990</ele>
+  <name>Etapa 22</name>
+  <desc>Frontera etapa 22|23 - km 464.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="40.854877" lon="-5.681274">
+  <ele>905</ele>
+  <name>Etapa 23</name>
+  <desc>Frontera etapa 23|24 - km 486.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.020308" lon="-5.681642">
+  <ele>813</ele>
+  <name>Etapa 24</name>
+  <desc>Frontera etapa 24|25 - km 507.1 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.195799" lon="-5.699388">
+  <ele>850</ele>
+  <name>Etapa 25</name>
+  <desc>Frontera etapa 25|26 - km 528.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.360415" lon="-5.771743">
+  <ele>743</ele>
+  <name>Etapa 26</name>
+  <desc>Frontera etapa 26|27 - km 549.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.527046" lon="-5.765227">
+  <ele>690</ele>
+  <name>Etapa 27</name>
+  <desc>Frontera etapa 27|28 - km 570.5 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.684417" lon="-5.804772">
+  <ele>704</ele>
+  <name>Etapa 28</name>
+  <desc>Frontera etapa 28|29 - km 591.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.827294" lon="-5.771173">
+  <ele>717</ele>
+  <name>Etapa 29</name>
+  <desc>Frontera etapa 29|30 - km 612.8 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.827354" lon="-5.955127">
+  <ele>730</ele>
+  <name>Etapa 30</name>
+  <desc>Frontera etapa 30|31 - km 633.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.992363" lon="-5.972397">
+  <ele>738</ele>
+  <name>Etapa 31</name>
+  <desc>Frontera etapa 31|32 - km 655.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.978949" lon="-6.157818">
+  <ele>790</ele>
+  <name>Etapa 32</name>
+  <desc>Frontera etapa 32|33 - km 676.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.014772" lon="-6.379418">
+  <ele>900</ele>
+  <name>Etapa 33</name>
+  <desc>Frontera etapa 33|34 - km 697.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.053032" lon="-6.581500">
+  <ele>960</ele>
+  <name>Etapa 34</name>
+  <desc>Frontera etapa 34|35 - km 718.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.039737" lon="-6.777839">
+  <ele>1120</ele>
+  <name>Etapa 35</name>
+  <desc>Frontera etapa 35|36 - km 739.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.033996" lon="-6.971114">
+  <ele>1220</ele>
+  <name>Etapa 36</name>
+  <desc>Frontera etapa 36|37 - km 760.7 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.073453" lon="-7.183072">
+  <ele>1079</ele>
+  <name>Etapa 37</name>
+  <desc>Frontera etapa 37|38 - km 781.8 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.067438" lon="-7.388154">
+  <ele>950</ele>
+  <name>Etapa 38</name>
+  <desc>Frontera etapa 38|39 - km 802.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.123386" lon="-7.555497">
+  <ele>907</ele>
+  <name>Etapa 39</name>
+  <desc>Frontera etapa 39|40 - km 824.1 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.205764" lon="-7.736227">
+  <ele>535</ele>
+  <name>Etapa 40</name>
+  <desc>Frontera etapa 40|41 - km 845.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.330715" lon="-7.864948">
+  <ele>133</ele>
+  <name>Etapa 41</name>
+  <desc>Frontera etapa 41|42 - km 866.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.463739" lon="-7.972870">
+  <ele>492</ele>
+  <name>Etapa 42</name>
+  <desc>Frontera etapa 42|43 - km 887.5 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.592815" lon="-8.071786">
+  <ele>680</ele>
+  <name>Etapa 43</name>
+  <desc>Frontera etapa 43|44 - km 908.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.688969" lon="-8.222804">
+  <ele>470</ele>
+  <name>Etapa 44</name>
+  <desc>Frontera etapa 44|45 - km 929.7 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.779976" lon="-8.387890">
+  <ele>216</ele>
+  <name>Etapa 45</name>
+  <desc>Frontera etapa 45|46 - km 950.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.869649" lon="-8.533028">
+  <ele>229</ele>
+  <name>Etapa 46</name>
+  <desc>Frontera etapa 46|47 - km 972.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.828994" lon="-8.606512">
+  <ele>137</ele>
+  <name>Etapa 47</name>
+  <desc>Frontera etapa 47|48 - km 993.1 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.694929" lon="-8.638243">
+  <ele>60</ele>
+  <name>Etapa 48</name>
+  <desc>Frontera etapa 48|49 - km 1014.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.530786" lon="-8.646595">
+  <ele>50</ele>
+  <name>Etapa 49</name>
+  <desc>Frontera etapa 49|50 - km 1035.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.368089" lon="-8.621524">
+  <ele>135</ele>
+  <name>Etapa 50</name>
+  <desc>Frontera etapa 50|51 - km 1056.5 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.207030" lon="-8.607147">
+  <ele>127</ele>
+  <name>Etapa 51</name>
+  <desc>Frontera etapa 51|52 - km 1077.6 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="42.061495" lon="-8.637127">
+  <ele>10</ele>
+  <name>Etapa 52</name>
+  <desc>Frontera etapa 52|53 - km 1098.8 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.904063" lon="-8.626072">
+  <ele>160</ele>
+  <name>Etapa 53</name>
+  <desc>Frontera etapa 53|54 - km 1119.9 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.756423" lon="-8.603247">
+  <ele>10</ele>
+  <name>Etapa 54</name>
+  <desc>Frontera etapa 54|55 - km 1141.0 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.605182" lon="-8.633490">
+  <ele>174</ele>
+  <name>Etapa 55</name>
+  <desc>Frontera etapa 55|56 - km 1162.2 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.460022" lon="-8.637553">
+  <ele>100</ele>
+  <name>Etapa 56</name>
+  <desc>Frontera etapa 56|57 - km 1183.3 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
+<wpt lat="41.306919" lon="-8.678954">
+  <ele>54</ele>
+  <name>Etapa 57</name>
+  <desc>Frontera etapa 57|58 - km 1204.4 de 1225.5 (etapa de 21.130 km)</desc>
+</wpt>
+
 <trk>
   <name>Tudong Via Delapidata 2024</name>
   <trkseg>

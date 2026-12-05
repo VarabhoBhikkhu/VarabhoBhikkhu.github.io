@@ -2,7 +2,7 @@
 title: "Las rutas de tudong de Luang Pu Sao Kantasilo"
 subtitle: "Itinerario de los viajes de retiro del maestro forestal Ajahn Sao (2434–2485 BE)"
 author: "Compilación y traducción del texto tailandés «Luang Pu Yai Sao Kantasilo»"
-date: "Proyecto de traducción — diciembre de 2026"
+date: 2026-12-05
 lang: es
 rights: "Traducción privada para uso del Venerable Varabho. Fuente primaria: โครงการหนังสือบูรพาจารย์ เล่ม ๕."
 description: >
@@ -10,6 +10,8 @@ description: >
   Ajahn Sao Kantasilo, tomada del libro biográfico de 630 páginas en tailandés,
   y traducida al español: lugares, fechas, cuevas, ríos y el viaje final a Laos.
 ---
+
+*Proyecto de traducción — diciembre de 2026*
 
 # Nota preliminar
 
