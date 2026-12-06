@@ -711,6 +711,78 @@ p {
 }
 
 /* ==========================================================================
+   Thumbnails de libros en la sección de Traducciones
+   ========================================================================== */
+.document-thumb {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  background: var(--fs-ivory);
+  border: 1px solid var(--fs-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.document-thumb svg {
+  width: 70%;
+  height: 70%;
+  max-height: 70%;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.12));
+}
+
+.document-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0.1) 100%);
+  pointer-events: none;
+}
+
+/* Ajuste del documento-item para incluir el thumbnail */
+.document-item {
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.document-item .document-thumb {
+  flex-shrink: 0;
+  max-width: 150px;
+}
+
+.document-item > div:not(.document-downloads),
+.document-item > h3,
+.document-item > span,
+.document-item > p {
+  flex: 1;
+}
+
+/* Envolver el contenido textual de cada item para que fluya junto al thumb */
+.document-item > h3.document-title,
+.document-item > span.document-meta,
+.document-item > p.document-desc,
+.document-item > span.document-status,
+.document-item > div.document-downloads {
+  margin-left: 0;
+}
+
+@media (max-width: 920px) {
+  .document-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .document-item .document-thumb {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
    Sección de Bibliografía y Typst (Color oficial #239DAD)
    ========================================================================== */
 .bib-box {
@@ -1003,6 +1075,72 @@ p {
 
 .footer-typst-note {
   color: var(--fs-bib);
+}
+
+/* ==========================================================================
+   Galería de fotos del monasterio
+   ========================================================================== */
+.gallery-section {
+  padding: 3.75rem 0 2rem;
+  border-top: 1px solid var(--fs-border);
+}
+
+.gallery-section .section-header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.gallery-section .section-header h2 {
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--fs-border);
+  background-color: var(--fs-ivory);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  transition: transform 300ms ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+  color: var(--fs-white);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+@media (max-width: 920px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-item img {
+    height: 200px;
+  }
 }
 
 /* ==========================================================================
